@@ -1,7 +1,10 @@
-// package DoOp;
+package DoOp;
 
 public class DoOp {
     public static String operate(String[] args) {
+        if (args.length < 3)
+            return "Error";
+
         int nb1 = Integer.parseInt(args[0]);
         int nb2 = Integer.parseInt(args[2]);
         switch (args[1]) {
