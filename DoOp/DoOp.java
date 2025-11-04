@@ -2,6 +2,8 @@
 
 public class DoOp {
     public static String operate(String[] args) {
+        System.out.println(args);
+
         if (args.length < 3)
             return "Error";
 
