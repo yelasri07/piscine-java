@@ -9,7 +9,7 @@ public class Cat {
             String st;
 
             while ((st = file.readLine()) != null)
-                System.out.println(st);
+                System.out.print(st);
 
             file.close();
         }
