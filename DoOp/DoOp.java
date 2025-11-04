@@ -16,8 +16,10 @@ public class DoOp {
                 return Integer.toString((nb1 * nb2));
             case "/":
                 return nb2 != 0 ? Integer.toString((nb1 / nb2)) : "Error";
-            default:
+            case "%":
                 return nb2 != 0 ? Integer.toString((nb1 % nb2)) : "Error";
+            default:
+                return "Error";
         }
 
     }
