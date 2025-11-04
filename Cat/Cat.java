@@ -1,15 +1,17 @@
-// package Cat;
+package Cat;
 
 import java.io.*;
 
 public class Cat {
     public static void cat(String[] args) throws IOException {
         for (String f : args) {
-            BufferedReader file = new BufferedReader(new FileReader(f));
-            String st;
+            FileInputStream file = new FileInputStream(f);
+            int st;
 
-            while ((st = file.readLine()) != null)
-                System.out.print(st + "\n");
+            byte[] data = new byte[1024];
+
+            while ((st = file.read(data)) != -1)
+                System.out.write(data, 0, st);
 
             file.close();
         }
