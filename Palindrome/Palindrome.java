@@ -5,6 +5,6 @@ public class Palindrome {
             s2 += s.charAt(i);
         }
 
-        return s.equals(s2);
+        return s.toLowerCase().equals(s2.toLowerCase());
     }
 }
