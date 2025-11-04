@@ -2,11 +2,6 @@
 
 public class DoOp {
     public static String operate(String[] args) {
-        for (String a:args) {
-            System.out.println("=>>>>>>>>>>>>");
-            System.out.println(a);
-        }
-
         if (args.length < 3)
             return "Error";
 
@@ -26,6 +21,5 @@ public class DoOp {
             default:
                 return "Error";
         }
-
     }
 }
