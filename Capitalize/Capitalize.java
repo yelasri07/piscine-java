@@ -22,7 +22,7 @@ public class Capitalize {
                 continue;
             }
 
-            if (!is_space) cap_data += data.charAt(i);
+            if (!is_space) cap_data += String.valueOf(data.charAt(i)).toLowerCase();
         }
 
         Files.writeString(Path.of(args[1]), cap_data);
