@@ -55,6 +55,6 @@ public class CelestialObject {
     }
 
     public static double getDistanceBetweenInKm(CelestialObject c1, CelestialObject c2) {
-        return getDistanceBetween(c1, c2) * 149597870.691;
+        return getDistanceBetween(c1, c2) * KM_IN_ONE_AU;
     }
 }
