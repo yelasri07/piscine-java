@@ -5,7 +5,7 @@ import java.util.*;
 
 public class FileSearch {
     public static String searchFile(String fileName) {
-        return search(fileName, "sdfdsfsdfsf/");
+        return search(fileName, "documents/");
     }
 
     static String search(String fileName, String current_dir) {
