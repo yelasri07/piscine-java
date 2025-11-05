@@ -5,14 +5,18 @@ import java.util.*;
 
 public class FileSearch {
     public static String searchFile(String fileName) {
-        return search(fileName, "FileSearch/");
+        return search(fileName, "sdfdsfsdfsf/");
     }
 
     static String search(String fileName, String current_dir) {
         File files = new File(current_dir);
 
-        for (File file:files.listFiles()) {
+        File[] listFiles = files.listFiles();
+        if (listFiles == null) {
+            return null;
+        }
 
+        for (File file:listFiles) {
             String f = getLastName(String.valueOf(file));
 
             if (!file.isDirectory()) {
