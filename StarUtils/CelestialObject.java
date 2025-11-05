@@ -67,7 +67,8 @@ public class CelestialObject {
     @Override
     public boolean equals(Object obj) {
         CelestialObject convObj = CelestialObject.class.cast(obj);
-        return this.name != null && convObj.name != null && this.name.equals(convObj.name) && this.x == convObj.x && this.y == convObj.y && this.z == convObj.z;
+
+        return convObj!= null && this.name != null && convObj.name != null && this.name.equals(convObj.name) && this.x == convObj.x && this.y == convObj.y && this.z == convObj.z;
     }
 
     @Override
