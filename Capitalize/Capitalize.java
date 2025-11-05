@@ -1,20 +1,30 @@
-package Capitalize;
+// package Capitalize;
 
 import java.io.*;
+import java.nio.file.*;
 
 public class Capitalize {
     public static void capitalize(String[] args) throws IOException {
-        FileInputStream input = new FileInputStream(args[0]);
-        FileOutputStream output = new FileOutputStream(args[1]);
+        String data = new String(Files.readAllBytes(Paths.get(args[0])));
 
-        byte[] data = new byte[1024];
-        int b;
+        Boolean is_space = true;
+        String cap_data = new String();
+        for (int i = 0; i < data.length(); i++) {
+            if (data.charAt(i) == ' ') {
+                is_space = true;
+                cap_data += data.charAt(i);
+                continue;
+            }
 
-        while ((b = input.read(data)) != -1) {
-            output.write(data, 0, b);
+            if (is_space) {
+                is_space = false;
+                cap_data += String.valueOf(data.charAt(i)).toUpperCase();
+                continue;
+            }
+
+            cap_data += data.charAt(i);
         }
 
-        input.close();
-        output.close();
+        Files.writeString(Path.of(args[1]), cap_data);
     }
 }
