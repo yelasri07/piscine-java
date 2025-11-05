@@ -1,4 +1,4 @@
-// package Capitalize;
+package Capitalize;
 
 import java.io.*;
 import java.nio.file.*;
@@ -25,6 +25,6 @@ public class Capitalize {
             if (!is_space) cap_data += String.valueOf(data.charAt(i)).toLowerCase();
         }
 
-        Files.writeString(Path.of(args[1]), cap_data);
+        Files.writeString(Path.of(args[1]), cap_data.strip());
     }
 }
