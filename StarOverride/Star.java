@@ -27,6 +27,8 @@ public class Star extends CelestialObject {
 
     @Override
     public boolean equals(Object obj) {
+        if (!(obj instanceof Star)) return false;
+
         Star s = Star.class.cast(obj);
         return s != null && this.hashCode() == s.hashCode();
     }
