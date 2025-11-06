@@ -23,12 +23,12 @@ public class Star extends CelestialObject {
     @Override
     public int hashCode() {
         return Objects.hash(this.name, this.x, this.y, this.z, this.magnitude);
-    } 
+    }
 
     @Override
     public boolean equals(Object obj) {
         Star s = Star.class.cast(obj);
-        return s != null && this.magnitude == s.magnitude;
+        return s != null && this.hashCode() == s.hashCode();
     }
 
     @Override
