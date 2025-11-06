@@ -31,7 +31,7 @@ public class Galaxy {
                 key = "Planet";
             }   
 
-            result.put(key, result.get(key) + c.mass);
+            result.put(key, result.get(key) + c.getMass());
         }
         
         return result;
