@@ -22,7 +22,7 @@ public class Star extends CelestialObject {
 
     @Override
     public int hashCode() {
-        return Objects.hash(this.magnitude);
+        return Objects.hash(this.name, this.x, this.y, this.z, this.magnitude);
     } 
 
     @Override
@@ -33,6 +33,6 @@ public class Star extends CelestialObject {
 
     @Override
     public String toString() {
-        return String.format("%s shines at the %.3f magnitude", this.getName(), this.magnitude);
+        return String.format("%s shines at the %.3f magnitude", this.name, this.magnitude);
     }
 }

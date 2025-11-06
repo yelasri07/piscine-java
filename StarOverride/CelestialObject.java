@@ -4,8 +4,8 @@ import java.lang.*;
 import java.util.*;
 
 public class CelestialObject {
-    private double x, y, z;
-    private String name;
+    protected double x, y, z;
+    protected String name;
     public static final double KM_IN_ONE_AU = 150000000;
 
     public CelestialObject() {
