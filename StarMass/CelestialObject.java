@@ -14,11 +14,13 @@ public class CelestialObject {
     }
 
     public CelestialObject(String name, double x, double y, double z, int mass) {
+        System.out.println("=>>>>");
+        System.out.println("hello");
         this.x = x;
         this.y = y;
-        this.z = z;
-        this.mass = mass;
-        this.name = name;
+        // this.z = z;
+        // this.mass = mass;
+        // this.name = name;
     }
 
     public double getX() {
