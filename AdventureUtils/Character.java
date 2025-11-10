@@ -1,4 +1,4 @@
-// package AdventureUtils;
+package AdventureUtils;
 
 import java.util.*;
 
@@ -43,18 +43,18 @@ public class Character {
     }
 
     public static String printStatus() {
-        String result = "------------------------------------------";
+        String result = "------------------------------------------\n";
 
         if (allCharacters.isEmpty()) {
-            result += "\nNobody's fighting right now !";
+            result += "Nobody's fighting right now !\n";
         } else {
-            result += "\nCharacters currently fighting : ";
+            result += "Characters currently fighting : \n";
             for (Character c:allCharacters) {
-                result += "\n - " + c.toString(); 
+                result += " - " + c.toString() + "\n"; 
             }
         }
 
-        result += "\n------------------------------------------\n";
+        result += "------------------------------------------\n";
 
         return result;
     }
