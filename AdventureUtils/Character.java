@@ -48,7 +48,7 @@ public class Character {
         if (allCharacters.isEmpty()) {
             result += "Nobody's fighting right now !\n";
         } else {
-            result += "Characters currently fighting : \n";
+            result += "Characters currently fighting :\n";
             for (Character c:allCharacters) {
                 result += " - " + c.toString() + "\n"; 
             }
