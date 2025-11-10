@@ -1,7 +1,7 @@
 // package AdventureSorcerer;
 
 public class Sorcerer extends Character implements Healer {
-    private int healCapacity;
+    private final int healCapacity;
 
     public Sorcerer(String name, int maxHealth, int healCapacity) {
         super(name, maxHealth);
