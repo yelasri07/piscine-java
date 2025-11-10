@@ -19,7 +19,7 @@ public class Sorcerer extends Character implements Healer {
 
     @Override
     public String toString() {
-        if (this.currentHealth != 0) return String.format("%s is a sorcerer with %d HP. It can heal %d HP", this.getName(), this.currentHealth, this.healCapacity);
-        return String.format("%s is a dead sorcerer. So bad, it could heal %d HP", this.getName(), this.healCapacity);
+        if (this.currentHealth != 0) return String.format("%s is a sorcerer with %d HP. It can heal %d HP.", this.getName(), this.currentHealth, this.healCapacity);
+        return String.format("%s is a dead sorcerer. So bad, it could heal %d HP.", this.getName(), this.healCapacity);
     }
 }
