@@ -13,13 +13,15 @@ public class Sorcerer extends Character implements Healer {
     }
 
     public void heal(Character c) {
-        c.currentHealth += this.healCapacity;
-        if (c.currentHealth > c.getMaxHealth()) c.currentHealth = c.getMaxHealth();
+        int maxHealth = c.getMaxHealth();
+        int currentHealth = c.getCurrentHealth();
+        c.setCurrentHealth(currentHealth + this.healCapacity);
+        if (currentHealth > maxHealth) c.setCurrentHealth(maxHealth);
     }
 
     @Override
     public String toString() {
-        if (this.currentHealth != 0) return String.format("%s is a sorcerer with %d HP. It can heal %d HP.", this.getName(), this.currentHealth, this.healCapacity);
+        if (this.getCurrentHealth() != 0) return String.format("%s is a sorcerer with %d HP. It can heal %d HP.", this.getName(), this.getCurrentHealth(), this.healCapacity);
         return String.format("%s is a dead sorcerer. So bad, it could heal %d HP.", this.getName(), this.healCapacity);
     }
 }
