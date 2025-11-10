@@ -60,11 +60,11 @@ public class Character {
     }
 
     public static Character fight(Character c1, Character c2) {
-        while (c1.getCurrentHealth() > 0 || c2.getCurrentHealth() > 0) {
+        while (c1.currentHealth > 0 || c2.currentHealth > 0) {
             c1.attack(c2);
-            if (c2.getCurrentHealth() == 0) return c1;
+            if (c2.currentHealth == 0) return c1;
             c2.attack(c1);
-            if (c1.getCurrentHealth() == 0) return c2;
+            if (c1.currentHealth == 0) return c2;
         }
 
         return c1;
