@@ -37,8 +37,8 @@ public abstract class Character {
         return String.format("%s : %s", this.name, healthFromat);
     }
 
-    abstract void takeDamage(int amount);
-    abstract void attack(Character character);
+    public abstract void takeDamage(int amount);
+    public abstract void attack(Character character);
 
     public static String printStatus() {
         String result = "------------------------------------------\n";
