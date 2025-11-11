@@ -28,7 +28,7 @@ public class Sorcerer extends Character implements Healer {
 
     public void takeDamage(int amount) throws DeadCharacterException {
         int newCurrentHealth = this.getCurrentHealth() - amount;
-        if (newCurrentHealth < 0) {
+        if (newCurrentHealth <= 0) {
             this.setCurrentHealth(0);
             throw new DeadCharacterException(this);
         } else {
