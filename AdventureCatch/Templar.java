@@ -13,7 +13,7 @@ public class Templar extends Character implements Healer, Tank {
 
     public void heal(Character c) throws DeadCharacterException {
         if (this.getCurrentHealth() == 0) throw new DeadCharacterException(this);
-        if (this.getCurrentHealth() == 0) throw new DeadCharacterException(c);
+        if (c.getCurrentHealth() == 0) throw new DeadCharacterException(c);
 
         int maxHealth = c.getMaxHealth();
         int currentHealth = c.getCurrentHealth();
