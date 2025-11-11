@@ -22,6 +22,7 @@ public class Monster extends Character {
     }
 
     public void attack(Character character) throws DeadCharacterException {
+        if (this.getCurrentHealth() == 0) throw new DeadCharacterException(this);
         int damage = this.getWeapon() != null ? this.getWeapon().getDamage() : 7;
         character.takeDamage(damage);
         if (character.getCurrentHealth() == 0) throw new DeadCharacterException(character);

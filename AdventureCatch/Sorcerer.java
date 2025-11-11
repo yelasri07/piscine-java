@@ -41,5 +41,6 @@ public class Sorcerer extends Character implements Healer {
         this.heal(this);
         int damage = this.getWeapon() != null ? this.getWeapon().getDamage() : 10;
         character.takeDamage(damage);
+        if (character.getCurrentHealth() == 0) throw new DeadCharacterException(character);
     }
 }

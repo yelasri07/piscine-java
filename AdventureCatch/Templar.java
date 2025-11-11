@@ -51,5 +51,6 @@ public class Templar extends Character implements Healer, Tank {
         this.heal(this);
         int damage = this.getWeapon() != null ? this.getWeapon().getDamage() : 6;
         character.takeDamage(damage);
+        if (character.getCurrentHealth() == 0) throw new DeadCharacterException(character);
     }
 }
