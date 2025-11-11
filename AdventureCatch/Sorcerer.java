@@ -11,7 +11,6 @@ public class Sorcerer extends Character implements Healer {
     }
 
     public void heal(Character c) throws DeadCharacterException {
-        if (this.getCurrentHealth() == 0) throw new DeadCharacterException(this);
         if (c.getCurrentHealth() == 0) throw new DeadCharacterException(c);
 
         int maxHealth = c.getMaxHealth();
@@ -39,6 +38,7 @@ public class Sorcerer extends Character implements Healer {
     }
 
     public void attack(Character character) throws DeadCharacterException {
+        if (this.getCurrentHealth() == 0) throw new DeadCharacterException(this);
         this.heal(this);
         int damage = this.getWeapon() != null ? this.getWeapon().getDamage() : 10;
         character.takeDamage(damage);
