@@ -28,6 +28,10 @@ public abstract class Character {
         return this.name;
     }
 
+    public Weapon getWeapon() {
+        return this.weapon;
+    }
+
     protected void setCurrentHealth(int currentHealth) {
         this.currentHealth = currentHealth;
     }
