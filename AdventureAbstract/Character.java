@@ -27,7 +27,7 @@ public abstract class Character {
         return this.name;
     }
 
-    public void setCurrentHealth(int currentHealth) {
+    protected void setCurrentHealth(int currentHealth) {
         this.currentHealth = currentHealth;
     }
 
