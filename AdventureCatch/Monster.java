@@ -20,6 +20,8 @@ public class Monster extends Character {
         } else {
             this.setCurrentHealth(newCurrentHealth);
         }
+
+        if (this.getCurrentHealth() == 0) throw new DeadCharacterException(this);
     }
 
     public void attack(Character character) throws DeadCharacterException {
