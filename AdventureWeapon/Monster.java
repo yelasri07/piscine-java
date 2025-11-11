@@ -6,8 +6,8 @@ public class Monster extends Character {
     }
 
     public String toString() {
-        if (this.getCurrentHealth() == 0) return String.format("%s is a monster and is dead. He has the weapon %s.", this.getName(), this.weapon.toString());
-        return String.format("%s is a monster with %d HP. He has the weapon %s.", this.getName(), this.getCurrentHealth(), this.weapon.toString());
+        if (this.getCurrentHealth() == 0) return String.format("%s is a monster and is dead. He has the weapon %s.", this.getName(), this.getWeapon().toString());
+        return String.format("%s is a monster with %d HP. He has the weapon %s.", this.getName(), this.getCurrentHealth(), this.getWeapon().toString());
     }
 
     public void takeDamage(int amount) {
@@ -20,7 +20,7 @@ public class Monster extends Character {
     }
 
     public void attack(Character character) {
-        int damage = this.weapon != null ? this.weapon.getDamage() : 7;
+        int damage = this.getWeapon() != null ? this.getWeapon().getDamage() : 7;
         character.takeDamage(damage);
     }
 }

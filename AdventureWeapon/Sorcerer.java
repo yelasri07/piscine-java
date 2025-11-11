@@ -19,8 +19,8 @@ public class Sorcerer extends Character implements Healer {
     @Override
     public String toString() {
         if (this.getCurrentHealth() != 0) return String.format("%s is a sorcerer with %d HP. It can heal %d HP. He has the weapon %s.", 
-        this.getName(), this.getCurrentHealth(), this.healCapacity, this.weapon.toString());
-        return String.format("%s is a dead sorcerer. So bad, it could heal %d HP. He has the weapon %s.", this.getName(), this.healCapacity, this.weapon.toString());
+        this.getName(), this.getCurrentHealth(), this.healCapacity, this.getWeapon().toString());
+        return String.format("%s is a dead sorcerer. So bad, it could heal %d HP. He has the weapon %s.", this.getName(), this.healCapacity, this.getWeapon().toString());
     }
 
     public void takeDamage(int amount) {
@@ -34,7 +34,7 @@ public class Sorcerer extends Character implements Healer {
 
     public void attack(Character character) {
         this.heal(this);
-        int damage = this.weapon != null ? this.weapon.getDamage() : 10;
+        int damage = this.getWeapon() != null ? this.getWeapon().getDamage() : 10;
         character.takeDamage(damage);
     }
 }

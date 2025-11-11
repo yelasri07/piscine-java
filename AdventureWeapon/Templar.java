@@ -28,9 +28,9 @@ public class Templar extends Character implements Healer, Tank {
     @Override
     public String toString() {
         if (this.getCurrentHealth() != 0) return String.format("%s is a strong Templar with %d HP. It can heal %d HP and has a shield of %d. He has the weapon %s.", 
-        this.getName(), this.getCurrentHealth(), this.healCapacity, this.shield, this.weapon.toString());
+        this.getName(), this.getCurrentHealth(), this.healCapacity, this.shield, this.getWeapon().toString());
         return String.format("%s has been beaten, even with its %d shield. So bad, it could heal %d HP. He has the weapon %s.", 
-        this.getName(), this.shield, this.healCapacity, this.weapon.toString());
+        this.getName(), this.shield, this.healCapacity, this.getWeapon().toString());
     }
 
     public void takeDamage(int amount) {
@@ -44,7 +44,7 @@ public class Templar extends Character implements Healer, Tank {
 
     public void attack(Character character) {
         this.heal(this);
-        int damage = this.weapon != null ? this.weapon.getDamage() : 6;
+        int damage = this.getWeapon() != null ? this.getWeapon().getDamage() : 6;
         character.takeDamage(damage);
     }
 }
