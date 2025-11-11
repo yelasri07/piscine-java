@@ -1,5 +1,7 @@
 // package AdventureAbstract;
 
+import java.lang.*;
+
 public class Monster extends Character {
     public Monster(String name, int maxHealth) {
         super(name, maxHealth);
@@ -11,7 +13,7 @@ public class Monster extends Character {
     }
 
     public void takeDamage(int amount) {
-        int newCurrentHealth = (int) (this.getCurrentHealth() - (amount * 0.8));
+        int newCurrentHealth = (int) Math.round(this.getCurrentHealth() - (amount * 0.8));
         if (newCurrentHealth < 0) {
             this.setCurrentHealth(0);
         } else {
