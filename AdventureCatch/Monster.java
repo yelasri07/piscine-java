@@ -11,6 +11,8 @@ public class Monster extends Character {
     }
 
     public void takeDamage(int amount) throws DeadCharacterException {
+        if (this.getCurrentHealth() == 0) throw new DeadCharacterException(this);
+
         int newCurrentHealth = (int) Math.round(this.getCurrentHealth() - (amount * 0.8));
         if (newCurrentHealth <= 0) {
             this.setCurrentHealth(0);
