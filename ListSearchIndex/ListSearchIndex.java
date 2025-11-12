@@ -13,7 +13,7 @@ public class ListSearchIndex {
         List<Integer> result = new ArrayList<>();
 
         for (int i = 0 ; i < list.size(); i++) {
-            if (list.get(i) == value) result.add(i);
+            if (list.get(i).equals(value)) result.add(i);
         }   
 
         return result;
