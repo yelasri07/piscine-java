@@ -10,7 +10,6 @@ public class KeepTheChange {
         int index = 0;
         int currentAmount = amount;
         while (currentAmount > 0) {
-            // System.out.println(result);
             int coin = list.get(index);
             currentAmount -= coin;
             if (currentAmount >= 0) {
