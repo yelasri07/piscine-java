@@ -37,14 +37,13 @@ public class StreamCollect {
     }
 
     public static String orderAndConcatWithSharp(Stream<String> s) {
-        String result = "##{";
         List<String> words = s.map(ele -> {
             return ele;
         }).collect(Collectors.toList());
 
         Collections.sort(words);
 
-        result += String.join(" # ", words) + "}";
+        String result = "{" + String.join(" # ", words) + "}";
 
         return result;
     }
