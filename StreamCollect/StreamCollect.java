@@ -21,10 +21,31 @@ public class StreamCollect {
     }
 
     public static Map<Integer, Optional<Integer>> getMaxByModulo4(Stream<Integer> s) {
-        // your code here
+        Map<Integer, Optional<Integer>> result = new HashMap<>();
+
+        s.forEach(ele -> {
+            Integer key = ele % 4;
+            if (result.containsKey(key)) {
+                if (ele > result.get(key).get()) result.put(key, Optional.of(ele));
+                return;
+            }
+
+            result.put(key, Optional.of(ele));
+        });
+
+        return result;
     }
 
-    // public static String orderAndConcatWithSharp(Stream<String> s) {
-    //     // your code here
-    // }
+    public static String orderAndConcatWithSharp(Stream<String> s) {
+        String result = "##{";
+        List<String> words = s.map(ele -> {
+            return ele;
+        }).collect(Collectors.toList());
+
+        Collections.sort(words);
+
+        result += String.join(" # ", words) + "}";
+
+        return result;
+    }
 }
