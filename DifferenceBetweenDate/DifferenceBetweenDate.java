@@ -5,6 +5,7 @@ import java.time.LocalDateTime;
 import java.time.LocalTime;
 import java.time.Period;
 import java.time.temporal.ChronoUnit;
+import java.lang.Math;
 
 public class DifferenceBetweenDate {
 
@@ -20,6 +21,6 @@ public class DifferenceBetweenDate {
 
     public static Long numberOfHoursBetweenDateTime(LocalDateTime dateTime1, LocalDateTime dateTime2) {
         if (dateTime1 == null || dateTime2 == null) return null;
-        return ChronoUnit.HOURS.between(dateTime1, dateTime2);
+        return Math.abs(ChronoUnit.HOURS.between(dateTime1, dateTime2));
     }   
 }
