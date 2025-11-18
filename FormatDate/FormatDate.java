@@ -10,7 +10,7 @@ public class FormatDate {
     public static String formatToFullText(LocalDateTime dateTime) {
         if (dateTime == null) return null;
 
-        String month = dateTime.getMonth().getDisplayName(TextStyle.FULL, Locale.FRENCH);
+        String month = dateTime.getMonth().getDisplayName(TextStyle.SHORT, Locale.FRENCH);
         return String.format("Le %d %s de l'an %d à %dh%dm et %ds", dateTime.getDayOfMonth(), month, dateTime.getYear(), dateTime.getHour(), dateTime.getMinute(), dateTime.getSecond());
     }
 
