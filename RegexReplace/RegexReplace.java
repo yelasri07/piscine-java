@@ -2,7 +2,7 @@ import java.util.regex.Pattern;
 
 public class RegexReplace {
     public static String removeUnits(String s) {
-        return s.replaceAll("(?<=\\d)cm|€(?=\\s|$)", "");
+        return s.replaceAll("(?<=\\d)(cm|€)(?=\\s|$)", "");
     }
     
     public static String obfuscateEmail(String s) {
