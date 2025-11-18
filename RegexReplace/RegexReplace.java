@@ -37,7 +37,7 @@ public class RegexReplace {
             String domaineName = secondPart.substring(point1 + 1);
             secondPart = secondPart.substring(0, point1).replaceAll(".", "*") +  "." + (!domaineName.matches("(com|org|net)") ? domaineName.replaceAll(".", "*") : domaineName);
         } else {
-            secondPart = secondPart.substring(0, point1).replaceAll(".", "*") + secondPart.substring(point1, point2 + 1) + secondPart.substring(point2).replaceAll(".", "*"); 
+            secondPart = secondPart.substring(0, point1).replaceAll(".", "*") + secondPart.substring(point1, point2 + 1) + secondPart.substring(point2 + 1).replaceAll(".", "*"); 
         }
 
         result += secondPart;
